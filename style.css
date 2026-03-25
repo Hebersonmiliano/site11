@@ -1,0 +1,18 @@
+h1{
+    color: blue;
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.imagens{
+    text-align: center;
+}
+
+p{
+    font-size: 50px;
+}
+
+body{
+    background-color: aquamarine;
+}
